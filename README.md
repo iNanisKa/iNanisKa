@@ -11,3 +11,5 @@
 [X / Twitter](https://x.com/Fslalshehri) · [Repositories](https://github.com/iNanisKa?tab=repositories)
 
 <sub>Open to interesting problems in UAS software, telemetry links and Qt/QML interfaces.</sub>
+
+<img src="./assets/heartbeat.svg" width="100%" alt="">
