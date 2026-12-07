@@ -14,8 +14,6 @@ LINK     x.com/Fslalshehri
 | | |
 |---|---|
 | **[Link16-JTIDS-Research](https://github.com/iNanisKa/Link16-JTIDS-Research)** | C++ research into Link 16 / JTIDS architecture, protocol analysis and simulation |
-| **KASWA** | Realtime virtual try-on in the browser, built with Next.js |
-| **Sahba** | Drag-and-drop radial file converter for Windows |
 
 ### Toolbox
 
