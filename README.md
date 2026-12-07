@@ -1,13 +1,6 @@
 <img src="./assets/header.svg" width="100%" alt="Faisal Alshehri — ground control systems engineer">
 
-```console
-$ status --vehicle faisal
-MODE     building ground control software for unmanned systems
-STACK    C++ · Qt 6 · QML · MAVLink · PX4 · Python · OpenCV
-SIDE     shipping small products on nights and weekends
-BASE     Jeddah, Saudi Arabia · UTC+3
-LINK     x.com/Fslalshehri
-```
+<img src="./assets/terminal.svg" width="100%" alt="Terminal: Senior Software Systems Engineer building ground control software for unmanned systems. C++, Qt 6, QML, MAVLink, PX4, Python, OpenCV. Jeddah, Saudi Arabia.">
 
 ### Selected work
 
