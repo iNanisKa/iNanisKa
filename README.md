@@ -12,4 +12,8 @@
 
 <img src="https://skillicons.dev/icons?i=cpp,qt,cmake,py,opencv,linux,git,nextjs,unreal" height="40" alt="C++, Qt, CMake, Python, OpenCV, Linux, Git, Next.js, Unreal Engine">
 
+### Reach me
+
+[X / Twitter](https://x.com/Fslalshehri) · [Repositories](https://github.com/iNanisKa?tab=repositories)
+
 <sub>Open to interesting problems in UAS software, telemetry links and Qt/QML interfaces.</sub>
