@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 56" width="760" height="56" role="img" aria-label="Heartbeat line">
+<style>.h{stroke-dasharray:140 1000;animation:m 3.2s linear infinite}@keyframes m{from{stroke-dashoffset:140}to{stroke-dashoffset:-1000}}@media (prefers-reduced-motion: reduce){.h{animation:none;stroke-dasharray:none}}</style>
+<path d="M0 28H250L262 28L270 12L282 44L292 20L300 28H470L482 28L490 12L502 44L512 20L520 28H760" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path class="h" d="M0 28H250L262 28L270 12L282 44L292 20L300 28H470L482 28L490 12L502 44L512 20L520 28H760" fill="none" stroke="#a3e635" stroke-width="2" stroke-linecap="round"/>
+</svg>
