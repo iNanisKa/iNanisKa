@@ -2,11 +2,7 @@
 
 <img src="./assets/terminal.svg" width="100%" alt="Terminal: Senior Software Systems Engineer building ground control software for unmanned systems. C++, Qt 6, QML, MAVLink, PX4, Python, OpenCV. Jeddah, Saudi Arabia.">
 
-### Selected work
-
-| | |
-|---|---|
-| **[Link16-JTIDS-Research](https://github.com/iNanisKa/Link16-JTIDS-Research)** | C++ research into Link 16 / JTIDS architecture, protocol analysis and simulation |
+<a href="https://github.com/iNanisKa/Link16-JTIDS-Research"><img src="./assets/project-link16.svg" width="100%" alt="Link16-JTIDS-Research: C++ research into Link 16 / JTIDS architecture, protocol analysis and simulation"></a>
 
 ### Toolbox
 
