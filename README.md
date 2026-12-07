@@ -4,9 +4,7 @@
 
 <a href="https://github.com/iNanisKa/Link16-JTIDS-Research"><img src="./assets/project-link16.svg" width="100%" alt="Link16-JTIDS-Research: C++ research into Link 16 / JTIDS architecture, protocol analysis and simulation"></a>
 
-### Toolbox
-
-<img src="https://skillicons.dev/icons?i=cpp,qt,cmake,py,opencv,linux,git,nextjs,unreal" height="40" alt="C++, Qt, CMake, Python, OpenCV, Linux, Git, Next.js, Unreal Engine">
+<img src="./assets/toolbox.svg" width="100%" alt="Toolbox: C++, Qt 6, QML, CMake, MAVLink, PX4, Python, OpenCV, Linux, Git, Next.js, Unreal Engine">
 
 ### Reach me
 
