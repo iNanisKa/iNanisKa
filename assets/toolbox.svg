@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 124" width="760" height="124" role="img" aria-label="Toolbox: C++, Qt 6, QML, CMake, MAVLink, PX4, Python, OpenCV, Linux, Git, Next.js, Unreal Engine" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14">
+<style>.c{animation:p 6s ease-in-out infinite}@keyframes p{0%,12%,100%{stroke:#30363d}6%{stroke:#a3e635}}@media (prefers-reduced-motion: reduce){.c{animation:none}}</style>
+<rect width="760" height="124" rx="14" fill="#0d1117"/><rect x=".5" y=".5" width="759" height="123" rx="14" fill="none" stroke="#30363d"/>
+<rect class="c" style="animation-delay:0.0s" x="24.0" y="24" width="53.3" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="50.6" y="45" text-anchor="middle" fill="#e6edf3">C++</text>
+<rect class="c" style="animation-delay:0.5s" x="87.3" y="24" width="61.7" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="118.1" y="45" text-anchor="middle" fill="#e6edf3">Qt 6</text>
+<rect class="c" style="animation-delay:1.0s" x="159.0" y="24" width="53.3" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="185.7" y="45" text-anchor="middle" fill="#e6edf3">QML</text>
+<rect class="c" style="animation-delay:1.5s" x="222.3" y="24" width="70.2" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="257.4" y="45" text-anchor="middle" fill="#e6edf3">CMake</text>
+<rect class="c" style="animation-delay:2.0s" x="302.4" y="24" width="87.0" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="346.0" y="45" text-anchor="middle" fill="#e6edf3">MAVLink</text>
+<rect class="c" style="animation-delay:2.5s" x="399.5" y="24" width="53.3" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="426.1" y="45" text-anchor="middle" fill="#e6edf3">PX4</text>
+<rect class="c" style="animation-delay:3.0s" x="462.8" y="24" width="78.6" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="502.0" y="45" text-anchor="middle" fill="#e6edf3">Python</text>
+<rect class="c" style="animation-delay:3.5s" x="551.3" y="24" width="78.6" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="590.6" y="45" text-anchor="middle" fill="#e6edf3">OpenCV</text>
+<rect class="c" style="animation-delay:4.0s" x="639.9" y="24" width="70.2" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="675.0" y="45" text-anchor="middle" fill="#e6edf3">Linux</text>
+<rect class="c" style="animation-delay:4.5s" x="24.0" y="68" width="53.3" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="50.6" y="89" text-anchor="middle" fill="#e6edf3">Git</text>
+<rect class="c" style="animation-delay:5.0s" x="87.3" y="68" width="87.0" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="130.8" y="89" text-anchor="middle" fill="#e6edf3">Next.js</text>
+<rect class="c" style="animation-delay:5.5s" x="184.3" y="68" width="137.6" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="253.1" y="89" text-anchor="middle" fill="#e6edf3">Unreal Engine</text>
+</svg>
